@@ -1,0 +1,40 @@
+.biodata {
+    display: flex;
+    justify-content: center;
+}
+
+.foto{
+    display: flex;
+   justify-content: center;
+}
+
+.table{
+    margin-bottom: 5px;
+    display: flex;
+
+}
+
+.tlb{
+    font-style: oblique;
+    font-weight: bold;  
+
+}
+
+.table{
+    margin-bottom: 20px;
+    margin-top: 20px;
+    font-style: inherit;
+}
+
+h1{
+    color: rgb(51, 113, 160);
+    font-size: 40px;
+}
+
+.tablee{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-direction: column;
+}
+
